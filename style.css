@@ -180,3 +180,15 @@ details p { margin-top:10px; color:var(--doux); }
 [dir="rtl"] body { font-family:"Segoe UI",Tahoma,Arial,sans-serif; }
 [dir="rtl"] h1, [dir="rtl"] h2 { letter-spacing:0; line-height:1.4; }
 [dir="rtl"] .fiche .fermer { right:auto; left:16px; }
+
+.carte.avec-photo { position:relative; overflow:hidden; }
+.vignette { display:block; width:calc(100% + 60px); max-width:none; margin:-30px -30px 18px; aspect-ratio:3/2; object-fit:cover; transition:scale .5s; }
+.carte.avec-photo:hover .vignette { scale:1.07; }
+.carte.avec-photo .icone { position:relative; margin-top:-52px; box-shadow:var(--ombre); }
+.credits { margin-top:28px; font-size:.85rem; }
+.credits a { display:block; color:var(--doux); margin-top:6px; }
+.carte.mini.avec-photo { flex-wrap:wrap; }
+.carte.mini .vignette { width:calc(100% + 40px); margin:-20px -20px 0; }
+.carte.mini.avec-photo > span.icone { margin-top:0; }
+.carte.mini.avec-photo { align-content:flex-start; }
+.carte.mini.avec-photo > .vignette { flex:0 0 auto; height:200px; aspect-ratio:auto; }
