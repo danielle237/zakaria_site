@@ -2,6 +2,17 @@
 (() => {
 const T = `
 Accueil|Home|الرئيسية
+Exemples d'interventions proposées, en photos d'illustration.|Examples of the jobs we offer, shown with stock photos.|أمثلة عن الخدمات التي نقدّمها، بصور توضيحية.
+Photo d'illustration|Stock photo|صورة توضيحية
+Façade vitrée d'un immeuble|Glass façade of a building|واجهة زجاجية لعمارة
+Dépoussiérage de panneaux solaires|Dusting solar panels|إزالة الغبار عن الألواح الشمسية
+Entretien d'un salon|Living room care|العناية بقاعة الجلوس
+Nettoyage d'un canapé|Cleaning a sofa|تنظيف أريكة
+Moquette avant et après nettoyage|Carpet before and after cleaning|موكيت قبل التنظيف وبعده
+Nettoyage d'une fenêtre|Cleaning a window|تنظيف نافذة
+Intérieur d'un véhicule|Car interior|داخل سيارة
+Image précédente|Previous image|الصورة السابقة
+Image suivante|Next image|الصورة التالية
 Nos services|Our services|خدماتنا
 Nos réalisations|Our work|أعمالنا
 À propos|About us|من نحن
@@ -27,6 +38,9 @@ Nos photos avant et après arrivent bientôt.|Our before and after photos are co
 Photo à venir|Photo coming soon|الصورة قريبًا
 Piscine : avant / après|Pool: before / after|مسبح: قبل / بعد
 Vitres : avant / après|Windows: before / after|زجاج: قبل / بعد
+Fauteuils et canapés : avant / après|Armchairs and sofas: before / after|أرائك وكنبات: قبل / بعد
+Marbre : avant / après|Marble: before / after|رخام: قبل / بعد
+Tapis et moquettes : avant / après|Rugs and carpets: before / after|زرابي وموكيت: قبل / بعد
 Panneaux solaires : avant / après|Solar panels: before / after|ألواح شمسية: قبل / بعد
 Comment ça marche|How it works|كيف نعمل
 Trois étapes simples.|Three simple steps.|ثلاث خطوات بسيطة.

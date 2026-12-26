@@ -134,6 +134,7 @@
     "licence": "CC BY-SA 4.0"
   }
 };
+  window.PHOTOS = P;
   const credits = [];
   document.querySelectorAll("#services .carte").forEach(carte => {
     const nom = carte.querySelector("h3").textContent;
